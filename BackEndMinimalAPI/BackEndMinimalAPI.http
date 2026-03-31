@@ -1,0 +1,6 @@
+@BackEndMinimalAPI_HostAddress = http://localhost:5020
+
+GET {{BackEndMinimalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,69 @@
+## =====================
+## .NET / ASP.NET Core
+## =====================
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# Publish output
+[Pp]ublish/
+PublishProfiles/
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# Entity Framework migrations (keep migrations, ignore snapshots if unwanted)
+# Uncomment below if you want to ignore migrations:
+# **/Migrations/
+
+# Build error logs
+build_errors.txt
+build_errors_utf8.txt
+build_error.log
+
+## =====================
+## Frontend (Vue / Node)
+## =====================
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+.vite/
+.vite-temp/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# VS Code (optional: keep extensions recommendation)
+.vscode/*
+!.vscode/extensions.json
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
